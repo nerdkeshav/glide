@@ -1,0 +1,28 @@
+# Secrets & local user configuration (NEVER commit your Gemini API key)
+glide_config.json
+*config.json
+.glide_write_probe
+.env
+.env.*
+*.key
+*.pem
+
+# Rust build artifacts (root Glide.exe is intentionally kept tracked for portable download)
+/target/
+/source/target/
+/source/Cargo.lock
+*.pdb
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
